@@ -1,4 +1,4 @@
-# air-monitor
+# tinyml-air-monitor
 
 On-device indoor air-quality monitoring on an STM32 Cortex-M4, written in
 async Rust with [embassy](https://embassy.dev). The end goal is to run a
